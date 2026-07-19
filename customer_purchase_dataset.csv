@@ -1,0 +1,11 @@
+Gender,Age,EstimatedSalary,Purchased
+Male,22,25000,0
+Female,28,45000,0
+Male,35,60000,1
+Female,42,85000,1
+Male,30,52000,0
+Female,48,95000,1
+Male,25,32000,0
+Female,38,70000,1
+Male,45,90000,1
+Female,27,40000,0
